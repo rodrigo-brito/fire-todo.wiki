@@ -1,4 +1,4 @@
-Rodrigo Brito built the FireTodo app as an Ad Supported app. This service is provided by [Rodrigo Brito at no cost and is intended for use as is.
+[Rodrigo Brito](https://github.com/rodrigo-brito) built the FireTodo app as an Ad Supported app. This service is provided by [Rodrigo Brito](https://github.com/rodrigo-brito) at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
